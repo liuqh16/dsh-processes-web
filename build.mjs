@@ -7,7 +7,7 @@
 import { writeFileSync, mkdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { build } from '/vePFS-Mindverse/user/liuqihan/code/side-project/deepseek-harness/node_modules/.pnpm/esbuild@0.28.1/node_modules/esbuild/lib/main.js'
+import { build } from 'esbuild'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const result = await build({
